@@ -1,4 +1,3 @@
-# EX No.4.2. CUT SECTION OF SOLIDS
 ## DATE:
 
 ## AIM: 
@@ -11,40 +10,32 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Autodesk Fusion 360 and click New to start a fresh design file. 2. Pick the view we want to start from (front, top or right). 
+3. Click Create Sketch and select the plane to begin drawing. 
+<img width="753" height="520" alt="image" src="https://github.com/user-attachments/assets/421d17f1-3a82-4158-b88c-47964aebfc39" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+4. Use the Line command to draw the base profile of the wine glass as per the given dimensions. 
+5. Draw the bottom base with a thickness of 3.759 mm and a length of 34.696 mm. 6. Draw the vertical stem 38.125 mm high and 3.124 mm thick.
+<img width="753" height="400" alt="image" src="https://github.com/user-attachments/assets/520d03ea-3b7a-4187-83fb-20cfa09393b7" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+7. Use the Arc command to draw the outer curve of the glass bowl with a radius of 57.429 mm. 
+8. Draw the inner curve with an arc of radius 53.670 mm to get the bowl thickness.
+9. <img width="753" height="387" alt="image" src="https://github.com/user-attachments/assets/c10bb3a2-9d82-4d48-be73-01f5209cc5a2" />
+9. Complete the upper part of the bowl and trim the extra lines to close the profile. 10. Check the sketch dimensions against the drawing and finish the sketch. 11. Go to Create > Revolve and select the closed wine glass profile. 
+12. Pick the vertical construction line as the axis and set the angle to 360 degrees.
+13. Click OK to get the 3D wine glass model. 
+14. Apply the required appearance to the model using the Appearance option. 15. Save the finished wine glass design.
+<img width="753" height="565" alt="image" src="https://github.com/user-attachments/assets/d225db5a-cec1-41d2-9b3c-68f2693e4357" />
+15. Save the finished wine glass design.
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
-
+<img width="753" height="687" alt="image" src="https://github.com/user-attachments/assets/a3a7ac0a-9a30-4bf4-b8de-78b4ef67f6e3" />
 
 ## RESULT:
+<img width="720" height="517" alt="image" src="https://github.com/user-attachments/assets/b76fc46e-7480-46b9-8b10-052bf414287a" />
+
 Thus, the cut section for solid model is created.
 
 
